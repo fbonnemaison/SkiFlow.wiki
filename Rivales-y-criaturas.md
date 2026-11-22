@@ -1,5 +1,3 @@
-# Rivales y criaturas
-
 ## Rivales (Descenso libre y Freestyle)
 
 Comentan al pasar cerca y, si te los llevas por delante, te caes y se quejan. Se pueden **saltar** (Espacio).

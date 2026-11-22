@@ -1,5 +1,3 @@
-# Preguntas frecuentes
-
 **macOS dice que no puede abrir SkiFlow.**
 Es normal: la app no está notarizada. Sigue los pasos de [[Instalación]] («Abrir igualmente»).
 

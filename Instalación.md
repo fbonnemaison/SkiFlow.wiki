@@ -1,5 +1,3 @@
-# Instalación
-
 Requiere **macOS 26 o superior**. SkiFlow es gratis y no necesita cuenta.
 
 1. Descarga el último `SkiFlow-<versión>.dmg` de [Releases](https://github.com/fbonnemaison/SkiFlow/releases/latest).

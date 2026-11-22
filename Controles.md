@@ -1,5 +1,3 @@
-# Controles
-
 | Teclado | Ratón / trackpad | Mando | Acción |
 |---|---|---|---|
 | ← / A, → / D | Mover el cursor | Stick izquierdo o cruceta | Girar (mantén la tecla para seguir girando) |

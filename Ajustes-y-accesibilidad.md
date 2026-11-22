@@ -1,5 +1,3 @@
-# Ajustes y accesibilidad
-
 Abre los ajustes con **⌘,**.
 
 ## General

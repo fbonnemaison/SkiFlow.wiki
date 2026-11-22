@@ -1,5 +1,3 @@
-# La montaña
-
 La montaña se genera a partir de una **semilla**: el mismo número da siempre la misma montaña (ver [[Récords y semillas|Récords-y-semillas]]). Cuanto más bajas, más cosas hay.
 
 ## Bandas de altitud (Descenso libre)

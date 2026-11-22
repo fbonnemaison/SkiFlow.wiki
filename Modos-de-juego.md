@@ -1,5 +1,3 @@
-# Modos de juego
-
 ## Descenso libre
 Baja lo más lejos posible por una montaña infinita que cambia de paisaje con la altitud (ver [[La montaña|La-montaña]]). A partir de los 2.000 m te persigue **el Kunk**. Se cruzan los rivales y sopla el viento de vez en cuando. R empieza en una montaña nueva.
 

@@ -1,5 +1,3 @@
-# Récords y semillas
-
 ## Récords
 En **Récords** (menú principal) ves tu **top 10** de cada modo y tus estadísticas: bajadas, metros, tiempo en la nieve, caídas, capturas del Kunk, encuentros con el Chupacabras, avalanchas, slaloms terminados y trucos.
 

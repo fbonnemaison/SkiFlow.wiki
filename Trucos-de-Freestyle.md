@@ -1,5 +1,3 @@
-# Trucos de Freestyle
-
 En el aire, en el modo Freestyle:
 
 | Tecla / botón | Truco | Puntos |

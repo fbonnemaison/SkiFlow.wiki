@@ -1,5 +1,3 @@
-# Compilar desde el código
-
 Necesitas Xcode 27 (y [XcodeGen](https://github.com/yonaskolb/XcodeGen) solo si cambias `project.yml`).
 
 ```bash

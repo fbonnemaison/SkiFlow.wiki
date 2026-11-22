@@ -1,5 +1,3 @@
-# Clima
-
 El tiempo cambia durante la bajada (siempre igual para una misma semilla).
 
 ## Nublados
